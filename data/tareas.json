@@ -1,0 +1,243 @@
+[
+    {
+        "id": 1790528265914,
+        "nombre": "Crear Pan",
+        "nombrep": "Proyecto 1",
+        "ifecha": "2026-09-28",
+        "tfecha": "2026-09-30",
+        "peso": "3",
+        "timeslap": "12",
+        "status": true
+    },
+    {
+        "id": 1790531371483,
+        "nombre": "Manolito",
+        "nombrep": "Silverfist",
+        "ifecha": "2014-02-27",
+        "tfecha": "2025-02-10",
+        "peso": "5",
+        "timeslap": "48",
+        "status": false
+    },
+    {
+        "id": 1790535908437,
+        "nombre": "Hablar con papá",
+        "nombrep": "Proyecto 3",
+        "ifecha": "2026-06-26",
+        "tfecha": "2026-09-17",
+        "peso": "5",
+        "timeslap": "8",
+        "status": true
+    },
+    {
+        "id": 1790537033325,
+        "nombre": "babaoi",
+        "nombrep": "babaoi",
+        "ifecha": "1111-11-11",
+        "tfecha": "1111-11-11",
+        "peso": "3",
+        "timeslap": "2",
+        "status": false
+    },
+    {
+        "id": 1790537349964,
+        "nombre": "Bajarte a una deidad",
+        "nombrep": "Proyecto 1",
+        "ifecha": "2026-09-11",
+        "tfecha": "2026-09-15",
+        "peso": "5",
+        "timeslap": "4",
+        "status": true
+    },
+    {
+        "id": 1790537529812,
+        "nombre": "Reflexcionar",
+        "nombrep": "Proyecto B",
+        "ifecha": "2026-11-12",
+        "tfecha": "2026-12-13",
+        "peso": "3",
+        "timeslap": "6",
+        "status": true
+    },
+    {
+        "id": 1790537640227,
+        "nombre": "seguir llorando un poquito mas",
+        "nombrep": "babaoi",
+        "ifecha": "4647-03-12",
+        "tfecha": "4687-01-04",
+        "peso": "2",
+        "timeslap": "1",
+        "status": false
+    },
+    {
+        "id": 1790537682868,
+        "nombre": "seguir Reflexcionar un poquito mas",
+        "nombrep": "Proyecto B",
+        "ifecha": "2026-11-14",
+        "tfecha": "2026-12-16",
+        "peso": "2",
+        "timeslap": "3",
+        "status": true
+    },
+    {
+        "id": 1790548399820,
+        "nombre": "Asignar una fecha para la reunion",
+        "nombrep": "Proyecto 3",
+        "ifecha": "2026-06-27",
+        "tfecha": "2026-07-15",
+        "peso": "5",
+        "timeslap": "48",
+        "status": true
+    },
+    {
+        "id": 1790548581239,
+        "nombre": "Daytona",
+        "nombrep": "Proyecto 3",
+        "ifecha": "2026-07-11",
+        "tfecha": "2026-07-15",
+        "peso": "5",
+        "timeslap": "12",
+        "status": true
+    },
+    {
+        "id": 1790548730068,
+        "nombre": "Refabricar el sentido comun",
+        "nombrep": "Proyecto 1",
+        "ifecha": "2026-09-20",
+        "tfecha": "2026-10-20",
+        "peso": "5",
+        "timeslap": "15",
+        "status": true
+    },
+    {
+        "id": 1790557127788,
+        "nombre": "Crear gatetes.",
+        "nombrep": "Proyecto?",
+        "ifecha": "2026-10-13",
+        "tfecha": "2026-10-20",
+        "peso": "2",
+        "timeslap": "2",
+        "status": false
+    },
+    {
+        "id": 1790580291606,
+        "nombre": "Hacer un plan de contingencia",
+        "nombrep": "Proyecto 1",
+        "ifecha": "2026-10-10",
+        "tfecha": "2026-11-07",
+        "peso": "5",
+        "timeslap": "2",
+        "status": true
+    },
+    {
+        "id": 1790613504408,
+        "nombre": "Let's go away",
+        "nombrep": "Proyecto 2",
+        "ifecha": "2028-12-13",
+        "tfecha": "2029-12-12",
+        "peso": "3",
+        "timeslap": "15",
+        "status": true
+    },
+    {
+        "id": 1790613551411,
+        "nombre": "Numeritos",
+        "nombrep": "Proyecto 4",
+        "ifecha": "2029-11-12",
+        "tfecha": "2029-12-12",
+        "peso": "3",
+        "timeslap": "1",
+        "status": false
+    },
+    {
+        "id": 1790613600285,
+        "nombre": "Daytonaaa",
+        "nombrep": "Proyecto 2",
+        "ifecha": "2029-12-13",
+        "tfecha": "2029-12-14",
+        "peso": "4",
+        "timeslap": "12",
+        "status": true
+    },
+    {
+        "id": 1790613636959,
+        "nombre": "Más numeritos",
+        "nombrep": "Proyecto 4",
+        "ifecha": "2029-12-13",
+        "tfecha": "2029-12-14",
+        "peso": "5",
+        "timeslap": "11",
+        "status": true
+    },
+    {
+        "id": 1791045515356,
+        "nombre": "Reyn TIME",
+        "nombrep": "Proyecto 3",
+        "ifecha": "2026-07-29",
+        "tfecha": "2026-08-12",
+        "peso": "5",
+        "timeslap": "59",
+        "status": true
+    },
+    {
+        "id": 1791081807047,
+        "nombre": "Comprar el pan para la cena",
+        "nombrep": "Proyecto P",
+        "ifecha": "2033-10-26",
+        "tfecha": "2033-10-27",
+        "peso": "3",
+        "timeslap": "2",
+        "status": false
+    },
+    {
+        "id": 1791132840492,
+        "nombre": "Soy un Placeholder",
+        "nombrep": "Proyecto 6",
+        "ifecha": "2030-10-03",
+        "tfecha": "2030-10-03",
+        "peso": "3",
+        "timeslap": "13",
+        "status": true
+    },
+    {
+        "id": 1791132897458,
+        "nombre": "Yo tambien",
+        "nombrep": "Proyecto 6",
+        "ifecha": "2030-10-05",
+        "tfecha": "2030-10-05",
+        "peso": "5",
+        "timeslap": "72",
+        "status": true
+    },
+    {
+        "id": 1791133132921,
+        "nombre": "Crear un mas gatetes.",
+        "nombrep": "Proyecto?",
+        "ifecha": "2026-11-01",
+        "tfecha": "2026-11-03",
+        "peso": "2",
+        "timeslap": "12",
+        "status": false
+    },
+    {
+        "id": 1791133309986,
+        "nombre": "Comprar queso",
+        "nombrep": "Proyecto P",
+        "ifecha": "2033-10-26",
+        "tfecha": "2033-10-26",
+        "peso": "5",
+        "timeslap": "1",
+        "status": false
+    },
+    {
+        "id": 1798051954808,
+        "nombre": "Empezar el pixelart",
+        "nombrep": "Proyecto de un juego",
+        "ifecha": "2026-12-24",
+        "tfecha": "2027-01-06",
+        "peso": "5",
+        "timeslap": "12",
+        "status": false,
+        "project_id": "1798051887485"
+    }
+]
