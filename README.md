@@ -1,7 +1,6 @@
 GPE - GESTION DE PROYECTOS EMPRESARIALES
 
-Gestion de proyectos empresariales es una pagina web local no desplegada que te permite visualizar tus proyectos y tareas de forma rapida,
-te permite crear reportes y trabajar en conjunto con varias personas (todavia en la misma PC)
+GPE es una aplicación web local para gestionar proyectos y tareas de forma colaborativa. Los usuarios acceden a las vistas de los proyectos y a los flujos de trabajo de las tareas a través de las páginas de los proyectos; los controladores de proyectos y tareas gestionan los cambios, mientras que los modelos representan los registros subyacentes. Los paneles de control de los proyectos y las vistas de informes transforman esos datos en resúmenes y gráficos
 
 Este proyecto es un trabajo en conjunto de varias personas que estamos aprendiendo a programar a lo largo del tiempo.
 
